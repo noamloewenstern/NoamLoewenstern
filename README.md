@@ -15,8 +15,8 @@
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NoamLoewenstern&theme=dracula)
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NoamLoewenstern&theme=date_night)
-![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NoamLoewenstern&theme=date_night)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NoamLoewenstern&theme=date_night)
+![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NoamLoewenstern&theme=date_night)
 
 <!-- ### Work Experience
 
@@ -212,7 +212,7 @@
           <img alt="Python" src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" />
           <img src="https://img.shields.io/badge/Airtable-18BFFF?style=flat-square&logo=Airtable&logoColor=white" />
           <img src="https://img.shields.io/static/v1?style=flat-square&message=Zapier&color=FF4A00&logo=Zapier&logoColor=FFFFFF&label=" />
-          <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-squareww&logo=github-actions&logoColor=white" />
+          <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" />
           <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=flat-square&logo=telegram&logoColor=white" />
       </td>
     </tr>

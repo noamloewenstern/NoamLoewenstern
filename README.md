@@ -60,7 +60,7 @@ AI-native engineer working on agentic engineering: harness design, context engin
   </tr>
   <tr>
     <td><b>Automation</b></td>
-    <td><img alt="Airtable" src="https://img.shields.io/badge/Airtable-18BFFF?style=flat-square&logo=Airtable&logoColor=white" /> <img alt="Telegram" src="https://img.shields.io/badge/Telegram-2CA5E0?style=flat-square&logo=telegram&logoColor=white" /></td>
+    <td><img alt="Airtable" src="https://img.shields.io/badge/Airtable-18BFFF?style=flat-square&logo=Airtable&logoColor=white" /> <img alt="Telegram" src="https://img.shields.io/badge/Telegram-2CA5E0?style=flat-square&logo=telegram&logoColor=white" /> <img alt="n8n" src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" /></td>
   </tr>
   <tr>
     <td><b>Security</b></td>
